@@ -1,0 +1,10 @@
+/* Problem 21: Count Digits */
+#include <stdio.h>
+int main(void) {
+    int n, count = 0;
+    scanf("%d", &n);
+    if (n == 0) count = 1;
+    while (n != 0) { count++; n /= 10; }
+    printf("%d\n", count);
+    return 0;
+}
